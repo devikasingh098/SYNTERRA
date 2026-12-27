@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="SYNTERRA Seven-Stage Clinical Research Agent Pipeline">
+  <!-- Outer Card -->
+  <rect x="1.5" y="1.5" width="1197" height="287" rx="24" fill="#F5F2EA" stroke="#20231F" stroke-width="3"/>
+
+  <!-- Header -->
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#3457E8">SEVEN-STAGE DETERMINISTIC RESEARCH AGENT</text>
+  <rect x="912" y="22" width="248" height="28" rx="14" fill="#C7EF52" stroke="#20231F" stroke-width="1.8"/>
+  <text x="1036" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#20231F">ZERO UNVALIDATED SQL</text>
+
+  <!-- Connecting Baseline -->
+  <line x1="90" y1="145" x2="1110" y2="145" stroke="#20231F" stroke-width="2.5" stroke-dasharray="6,5"/>
+
+  <!-- Stage 01 -->
+  <g transform="translate(36, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#FFFFFF" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#3457E8"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">01</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="800" fill="#20231F">NLU</text>
+    <text x="12" y="80" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">Intent, age, gender,</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">injection &amp; PII</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">pattern checks</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#3457E8">nlu.py</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(201, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#FFFFFF" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#3457E8"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">02</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Concept</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Resolution</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">SNOMED · RxNorm</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">LOINC · IFCC units</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#3457E8">concept_resolver.py</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(366, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#E9E7DF" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#20231F"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#C7EF52">03</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Research</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Planning</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#4A4D46">Criteria, follow-ups,</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#4A4D46">clarification prompts</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#20231F">planner.py</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(531, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#20231F" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#C7EF52"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#20231F">04</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SQL</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Compilation</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#E9E7DF">Parameterized</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#E9E7DF">read-only CTEs</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#C7EF52">sql_compiler.py</text>
+  </g>
+
+  <!-- Stage 05 -->
+  <g transform="translate(696, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#FF784F" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#20231F"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">05</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Privacy</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Guard</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#20231F">n &lt; 10, complementary</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#20231F">&amp; delta checks</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#20231F">privacy_guard.py</text>
+  </g>
+
+  <!-- Stage 06 -->
+  <g transform="translate(861, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#3457E8" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#FFFFFF"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#3457E8">06</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">DuckDB</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Execution</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#E9E7DF">Funnel, stats,</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#E9E7DF">DSFP fingerprint</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#C7EF52">executor.py</text>
+  </g>
+
+  <!-- Stage 07 -->
+  <g transform="translate(1026, 76)">
+    <rect x="4" y="4" width="138" height="142" rx="16" fill="#20231F"/>
+    <rect x="0" y="0" width="138" height="142" rx="16" fill="#C7EF52" stroke="#20231F" stroke-width="2"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#20231F"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#C7EF52">07</text>
+    <text x="12" y="60" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Methodology</text>
+    <text x="12" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="800" fill="#20231F">Explanation</text>
+    <text x="12" y="96" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#20231F">Codes, date rules,</text>
+    <text x="12" y="112" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#20231F">limits &amp; warnings</text>
+    <text x="12" y="131" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#20231F">explainer.py</text>
+  </g>
+
+  <!-- Bottom Legend Bar -->
+  <rect x="36" y="242" width="1128" height="28" rx="8" fill="#FFFFFF" stroke="#20231F" stroke-width="1.5"/>
+  <text x="54" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#20231F">INPUT:</text>
+  <text x="104" y="260" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">Natural-language clinical question or follow-up</text>
+  <text x="415" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#3457E8">→</text>
+  <text x="440" y="260" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#20231F">OUTPUT:</text>
+  <text x="502" y="260" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#5A5D55">Suppressed aggregate count · exclusion funnel · SQL preview · safe CSV export · reproducible session</text>
+</svg>

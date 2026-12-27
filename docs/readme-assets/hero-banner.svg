@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SYNTERRA — Clinical data. Connected with precision.">
+  <defs>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#20231F" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Editorial Canvas -->
+  <rect x="0" y="0" width="1200" height="420" rx="28" fill="#F5F2EA"/>
+  <rect x="0" y="0" width="1200" height="420" rx="28" fill="url(#dotGrid)"/>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="27" fill="none" stroke="#20231F" stroke-width="3"/>
+
+  <!-- Top Utility Bar -->
+  <rect x="44" y="34" width="256" height="34" rx="17" fill="#C7EF52" stroke="#20231F" stroke-width="2"/>
+  <circle cx="63" cy="51" r="5" fill="#20231F"/>
+  <text x="77" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#20231F">CLINICAL RESEARCH STUDIO</text>
+
+  <rect x="946" y="34" width="210" height="34" rx="17" fill="#FFFFFF" stroke="#20231F" stroke-width="2"/>
+  <text x="1051" y="56" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#3457E8">DUCKDB · FASTAPI · REACT</text>
+
+  <!-- Right Geometric Color Block Panel -->
+  <g transform="translate(808, 96)">
+    <!-- Hard offset shadow -->
+    <rect x="8" y="8" width="348" height="226" rx="22" fill="#20231F"/>
+    <rect x="0" y="0" width="348" height="226" rx="22" fill="#3457E8" stroke="#20231F" stroke-width="2.5"/>
+
+    <!-- Minimal Scientific Precision Grid inside panel -->
+    <line x1="28" y1="68" x2="320" y2="68" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+    <line x1="28" y1="126" x2="320" y2="126" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+    <line x1="174" y1="68" x2="174" y2="198" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <text x="28" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#C7EF52">VERIFIED BENCHMARK</text>
+    <circle cx="310" cy="40" r="6" fill="#C7EF52"/>
+
+    <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#E9E7DF">STANDARDIZED ROWS</text>
+    <text x="28" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="21" font-weight="800" fill="#FFFFFF">1,889,620</text>
+
+    <text x="28" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#E9E7DF">COHORT RESULT</text>
+    <text x="28" y="196" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" fill="#C7EF52">66</text>
+
+    <text x="192" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#E9E7DF">PSEUDONYMIZED</text>
+    <text x="192" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="21" font-weight="800" fill="#FFFFFF">3,539</text>
+
+    <text x="192" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#E9E7DF">QUARANTINED</text>
+    <text x="192" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800" fill="#FF784F">1,412</text>
+  </g>
+
+  <!-- Custom Brand Emblem + Wordmark -->
+  <g transform="translate(44, 106)">
+    <!-- Isometric Connected Node Mark -->
+    <rect x="0" y="0" width="76" height="76" rx="18" fill="#20231F"/>
+    <polygon points="38,16 58,27 58,49 38,60 18,49 18,27" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round"/>
+    <line x1="38" y1="16" x2="38" y2="38" stroke="#C7EF52" stroke-width="2.4"/>
+    <line x1="18" y1="27" x2="38" y2="38" stroke="#3457E8" stroke-width="2.4"/>
+    <line x1="58" y1="27" x2="38" y2="38" stroke="#FF784F" stroke-width="2.4"/>
+    <circle cx="38" cy="16" r="4.5" fill="#C7EF52"/>
+    <circle cx="18" cy="27" r="4.5" fill="#3457E8"/>
+    <circle cx="58" cy="27" r="4.5" fill="#FF784F"/>
+    <circle cx="38" cy="38" r="5" fill="#FFFFFF"/>
+    <circle cx="38" cy="60" r="4" fill="#FFFFFF"/>
+
+    <!-- Wordmark -->
+    <text x="98" y="61" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="76" font-weight="900" letter-spacing="-2.5" fill="#20231F">SYNTERRA</text>
+  </g>
+
+  <!-- Tagline with Acid Lime Highlight -->
+  <g transform="translate(44, 212)">
+    <text x="0" y="34" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#20231F">Clinical data.</text>
+    <rect x="226" y="1" width="204" height="44" rx="10" fill="#C7EF52" stroke="#20231F" stroke-width="2"/>
+    <text x="240" y="34" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#20231F">Connected</text>
+    <text x="444" y="34" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#20231F">with precision.</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="44" y="294" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#4A4D46">A privacy-aware clinical research data platform with a 7-stage</text>
+  <text x="44" y="320" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#4A4D46">natural-language research agent powered by DuckDB and FastAPI.</text>
+
+  <!-- Bottom Editorial Color-Block Ribbon -->
+  <g transform="translate(44, 354)">
+    <rect x="0" y="0" width="268" height="36" rx="10" fill="#20231F"/>
+    <text x="134" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#C7EF52">340.9 MB STREAMING INGEST</text>
+
+    <rect x="282" y="0" width="256" height="36" rx="10" fill="#E9E7DF" stroke="#20231F" stroke-width="2"/>
+    <text x="410" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#20231F">HMAC-SHA256 PSEUDONYMS</text>
+
+    <rect x="552" y="0" width="248" height="36" rx="10" fill="#FF784F" stroke="#20231F" stroke-width="2"/>
+    <text x="676" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#20231F">CELL GUARD · n ≥ 10</text>
+
+    <rect x="814" y="0" width="298" height="36" rx="10" fill="#FFFFFF" stroke="#20231F" stroke-width="2"/>
+    <text x="963" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#3457E8">31/31 PYTEST · DATE-SHIFT 66==66</text>
+  </g>
+</svg>
