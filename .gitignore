@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# DuckDB & local data files (never commit clinical/synthetic datasets)
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+data/
+datasets/
+synterra-data/
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+*.tsbuildinfo
+.vite/
+playwright-report/
+test-results/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

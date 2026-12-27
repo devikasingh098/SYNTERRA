@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    color: #20231F;
+    background-color: #F5F2EA;
+    scroll-behavior: smooth;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  :focus-visible {
+    outline: 2.5px solid #3457E8;
+    outline-offset: 2px;
+  }
+}
+
+.studio-panel {
+  background-color: #FFFFFF;
+  border: 1.5px solid #20231F;
+  box-shadow: 4px 4px 0px 0px #20231F;
+}
+
+.studio-panel-flat {
+  background-color: #FFFFFF;
+  border: 1.5px solid #20231F;
+}
+
+.studio-panel-stone {
+  background-color: #E9E7DF;
+  border: 1.5px solid #20231F;
+}
+
+.studio-panel-dark {
+  background-color: #20231F;
+  color: #F5F2EA;
+  border: 1.5px solid #20231F;
+}
+
+.studio-panel-cobalt {
+  background-color: #3457E8;
+  color: #FFFFFF;
+  border: 1.5px solid #20231F;
+  box-shadow: 4px 4px 0px 0px #20231F;
+}
+
+.studio-btn-primary {
+  background-color: #3457E8;
+  color: #FFFFFF;
+  border: 1.5px solid #20231F;
+  box-shadow: 2px 2px 0px 0px #20231F;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.studio-btn-primary:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px 0px #20231F;
+  background-color: #2948CC;
+}
+
+.studio-btn-primary:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px 0px #20231F;
+}
+
+.studio-btn-secondary {
+  background-color: #FFFFFF;
+  color: #20231F;
+  border: 1.5px solid #20231F;
+  box-shadow: 2px 2px 0px 0px #20231F;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.studio-btn-secondary:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px 0px #20231F;
+  background-color: #E9E7DF;
+}
+
+.studio-grid-bg {
+  background-image: radial-gradient(#20231F14 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@keyframes studioFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.studio-enter {
+  animation: studioFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
