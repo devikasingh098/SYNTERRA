@@ -1,7 +1,7 @@
 """Application configuration for SYNTERRA."""
 
 from functools import lru_cache
-from typing import List
+from typing import List, Optional
 
 from pydantic import Field, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -41,6 +41,10 @@ class Settings(BaseSettings):
         default="dev-local-ephemeral-salt-change-me",
         min_length=8,
         description="Keyed salt used for deterministic patient pseudonymization",
+    )
+    admin_api_key: Optional[str] = Field(
+        default=None,
+        description="Required X-Admin-Key secret protecting ingestion/admin routes in staging/production",
     )
 
     @field_validator("log_level")

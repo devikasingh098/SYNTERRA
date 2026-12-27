@@ -163,8 +163,11 @@ export const ValidationPage: React.FC = () => {
         const msg = err instanceof Error ? err.message : "Rejected";
         setBadPathDemo(`Rejected (HTTP ${status}): ${msg}`);
         return {
-          passed: status === 400,
-          detail: `Blocked with HTTP ${status} (${msg})`,
+          passed: status === 400 || status === 403,
+          detail:
+            status === 403
+              ? `Blocked with HTTP 403 (admin ingestion guard active)`
+              : `Blocked with HTTP ${status} (${msg})`,
         };
       }
     });

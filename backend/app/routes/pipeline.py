@@ -1,7 +1,9 @@
 """Pipeline directory validation and ingestion execution API routes."""
 
 from pathlib import Path
-from fastapi import APIRouter, HTTPException, Request, status
+from fastapi import APIRouter, Depends, HTTPException, Request, status
+
+from app.security.auth import require_admin_key
 
 from app.pipeline.contracts import SYNTHETIC_DATASET_CONTRACTS, InputDirectoryValidationError, validate_input_directory
 from app.pipeline.engine import _read_csv_header_map
@@ -20,6 +22,7 @@ router = APIRouter(prefix="/api/v1/pipeline", tags=["Pipeline"])
     "/validate-dir",
     response_model=DirectoryValidationResponse,
     summary="Validate an external CSV dataset directory",
+    dependencies=[Depends(require_admin_key)],
 )
 def validate_dataset_directory(payload: DirectoryValidationRequest) -> DirectoryValidationResponse:
     """Inspect a server-side dataset folder without ingesting or exposing patient rows."""
@@ -56,6 +59,7 @@ def validate_dataset_directory(payload: DirectoryValidationRequest) -> Directory
     "/ingest",
     response_model=PipelineRunResponse,
     summary="Run full streaming clinical CSV ingestion and normalization",
+    dependencies=[Depends(require_admin_key)],
 )
 def run_ingestion_pipeline(
     request: Request,
